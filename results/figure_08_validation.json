@@ -1,0 +1,46 @@
+[
+  {
+    "check": "Architecture panel e uses trained basis projections",
+    "passed": true
+  },
+  {
+    "check": "Toy FI circle_ordered",
+    "passed": true
+  },
+  {
+    "check": "Toy RDM circle_ordered",
+    "passed": true
+  },
+  {
+    "check": "Toy FI ellipse_uniform_angle",
+    "passed": true
+  },
+  {
+    "check": "Toy RDM ellipse_uniform_angle",
+    "passed": true
+  },
+  {
+    "check": "Toy FI ellipse_high_aspect",
+    "passed": true
+  },
+  {
+    "check": "Toy RDM ellipse_high_aspect",
+    "passed": true
+  },
+  {
+    "check": "Figure8 optic-flow centroid heatmap",
+    "passed": true
+  },
+  {
+    "check": "Figure8 neural preferred-density heatmap",
+    "passed": true
+  },
+  {
+    "check": "Figure8 headingwise density MSTd population",
+    "passed": true
+  },
+  {
+    "check": "Figure8 headingwise density Macaque-statistics",
+    "passed": true
+  }
+]

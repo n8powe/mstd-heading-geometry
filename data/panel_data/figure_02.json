@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "title": "Preferred-heading\ndensity",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": "Neurons (%)"
+  },
+  {
+    "index": 1,
+    "title": "Density\u2013FI\nmismatch",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Normalized value"
+  },
+  {
+    "index": 2,
+    "title": "Tuning widths",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": "FWHM width (deg)"
+  },
+  {
+    "index": 3,
+    "title": "MSTd RDM, 0\u00b0",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Azimuth (deg)"
+  },
+  {
+    "index": 4,
+    "title": "Centroid distance\n0\u00b0 elevation",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Relative distance to centroid"
+  },
+  {
+    "index": 5,
+    "title": "MSTd RDM, 45\u00b0",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Azimuth (deg)"
+  },
+  {
+    "index": 6,
+    "title": "Centroid distance\n45\u00b0 elevation",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Relative distance to centroid"
+  },
+  {
+    "index": 7,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Cosine distance"
+  }
+]

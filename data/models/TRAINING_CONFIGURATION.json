@@ -1,0 +1,50 @@
+{
+  "MT_shape": [
+    15,
+    15,
+    16,
+    5
+  ],
+  "n_features": 18000,
+  "old_MT_shape": [
+    15,
+    15,
+    8,
+    5
+  ],
+  "direction_kappa": 4.5,
+  "direction_expression": "exp(4.5*cos(delta)-1)",
+  "direction_spacing_deg": 22.5,
+  "speed_preferences_deg_s": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "speed_s0": 0.33,
+  "speed_sigma_log2": 1.16,
+  "camera": "calibrated 90-degree pinhole, unchanged",
+  "depths_m": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "heading_convention": "90 forward, 270 backward, 0 right, 180 left; +elevation up",
+  "training_samples": 6000,
+  "runs": 14,
+  "components": 64,
+  "priors": "same saved draws: uniform and bottom33% macaque azimuth KDE sigma10deg; uniform-solid-angle elevation",
+  "translation_speed_m_s": "matched loguniform 0.125..8, saved rotations unchanged",
+  "noise": "same independent tangent Gaussian field seed20261128, sd180/pi deg/s",
+  "NMF": "MU/random seeds12..25 max_iter1400 tol1e-4; basis projection",
+  "ICA": "exact full-SVD64 whitening; FastICA max_iter800 tol1e-4; signed and positive-part mixing basis",
+  "training_dtype": "float64",
+  "saved_basis_dtype": "float32; direction error verified <0.001deg",
+  "evaluation": "native26 plus direct 15deg and 7.5deg sphere; dense vector sums solid-angle weighted",
+  "original_models_unchanged": true,
+  "source": "/Users/natep/Documents/All_analyses_MSTd_/paper_figures_logspeed_bottom33_pinhole90_20261126",
+  "total_new_fits": 112
+}

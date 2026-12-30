@@ -1,0 +1,24 @@
+{
+  "n_total_samples": 7299,
+  "n_moving_samples": 6350,
+  "speed_threshold": 0.05,
+  "fps": 30.0,
+  "speed_n_bins": 3,
+  "azimuth_bins_2d": 72,
+  "elevation_bins_2d": 36,
+  "smooth_sigma_bins_2d": 1.0,
+  "joint_order": "Nose-Head-Neck-RShoulder-RHand-LShoulder-LHand-Hip-RKnee-RFoot-LKnee-LFoot-Tail",
+  "azimuth_convention": "0\u00b0=Right, 90\u00b0=Forward, 180\u00b0=Left, 270\u00b0=Backward",
+  "elevation_convention": "0\u00b0=Horizontal, +90\u00b0=Up, -90\u00b0=Down",
+  "batches_loaded": [
+    "Batch7",
+    "Batch9",
+    "Batch9a",
+    "Batch9b",
+    "Batch10",
+    "Batch11"
+  ],
+  "n_raw_labeled_frames": 7299,
+  "monkey_count_in_export": "not stored; six batches do not establish six animals",
+  "study_reference": "Bala et al. 2020, Nature Communications 11:4560; full study n=4, batch-to-animal mapping unverified"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 1,
+    "title": "Predicted heading\ndistribution",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": "Neurons (%)"
+  },
+  {
+    "index": 2,
+    "title": "Predicted tuning\nwidths",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": "FWHM width (deg)"
+  },
+  {
+    "index": 3,
+    "title": "Optic-flow RDM",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Azimuth (deg)"
+  },
+  {
+    "index": 4,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 5,
+    "title": "Optic-flow\nFisher metric",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Normalized value"
+  },
+  {
+    "index": 6,
+    "title": "Model MT RDM",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 7,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 8,
+    "title": "Model MT\nFisher metric",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 9,
+    "title": "Model MST RDM",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 10,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 11,
+    "title": "Model MST\nFisher metric",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "script": "prepare_neural_responses.py",
+    "returncode": 0,
+    "seconds": 1.395585416
+  },
+  {
+    "script": "figure_01_framework.py",
+    "returncode": 0,
+    "seconds": 1.479646042
+  },
+  {
+    "script": "figure_02_MSTd_tuning_and_centroid.py",
+    "returncode": 0,
+    "seconds": 2.237279625
+  },
+  {
+    "script": "figure_03_macaque_heading_statistics.py",
+    "returncode": 0,
+    "seconds": 1.5546017079999999
+  },
+  {
+    "script": "figure_04_flow_MT_MST.py",
+    "returncode": 0,
+    "seconds": 2.3188064170000002
+  },
+  {
+    "script": "figure_05_forward_backward_statistics.py",
+    "returncode": 0,
+    "seconds": 2.271111124999999
+  },
+  {
+    "script": "figure_06_fullspace_RDM_similarity.py",
+    "returncode": 0,
+    "seconds": 2.843289917
+  },
+  {
+    "script": "figure_07_three_model_tuning.py",
+    "returncode": 0,
+    "seconds": 3.4859261670000006
+  },
+  {
+    "script": "figure_08_toy_manifolds.py",
+    "returncode": 0,
+    "seconds": 7.400671917
+  },
+  {
+    "script": "supplement_ICA_ReLU.py",
+    "returncode": 0,
+    "seconds": 3.473048583999997
+  },
+  {
+    "script": "supplement_ICA_signed.py",
+    "returncode": 0,
+    "seconds": 3.4807113749999985
+  },
+  {
+    "script": "compare_models_to_data.py",
+    "returncode": 0,
+    "seconds": 6.259367584000003
+  },
+  {
+    "script": "audit_toy_run_selection.py",
+    "returncode": 0,
+    "seconds": 0.7802121249999985
+  }
+]

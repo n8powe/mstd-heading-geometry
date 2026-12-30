@@ -1,0 +1,18 @@
+[
+  {
+    "check": "behavior azimuth histogram",
+    "passed": true
+  },
+  {
+    "check": "Figure3 FI is the246-neuron Gu2006 reference",
+    "passed": true
+  },
+  {
+    "check": "Joint heading counts recomputed",
+    "passed": true
+  },
+  {
+    "check": "Joint heading density recomputed",
+    "passed": true
+  }
+]

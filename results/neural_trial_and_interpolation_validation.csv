@@ -1,0 +1,6 @@
+check,n,passed
+"Gu2010 workbook882unique rows,pooled widths and convention conversion",882,True
+Gu2006 visual trial means reproduce retained response matrix,246,True
+Gu2006 periodic interpolation matches Figure2 matrix,246,True
+Gu2010 cardinal-only periodic interpolation matches485 FI source,485,True
+Gu2010 independent Poisson FI matches saved per-unit FI,485,True

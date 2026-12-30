@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "title": "Macaque headings\nacross azimuths",
+    "xlabel": "Heading azimuth (deg)",
+    "ylabel": "Samples (%)"
+  },
+  {
+    "index": 1,
+    "title": "Heading frequency\nand MSTd discriminability",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Normalized value"
+  },
+  {
+    "index": 2,
+    "title": "Joint heading\ndistribution",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Elevation (deg)"
+  },
+  {
+    "index": 3,
+    "title": "",
+    "xlabel": "Azimuth",
+    "ylabel": "%"
+  },
+  {
+    "index": 4,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Probability density"
+  }
+]

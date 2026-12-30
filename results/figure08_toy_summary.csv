@@ -1,0 +1,4 @@
+condition,n_units,median_width_deg,n_selected_runs
+circle_ordered,896,123.24999999999999,14
+ellipse_uniform_angle,896,132.625,14
+ellipse_high_aspect,896,142.0,14

@@ -1,0 +1,22 @@
+[
+  {
+    "check": "neural RDM 0",
+    "passed": true
+  },
+  {
+    "check": "neural centroid 0",
+    "passed": true
+  },
+  {
+    "check": "neural RDM 45",
+    "passed": true
+  },
+  {
+    "check": "neural centroid 45",
+    "passed": true
+  },
+  {
+    "check": "neural FI figure2",
+    "passed": true
+  }
+]

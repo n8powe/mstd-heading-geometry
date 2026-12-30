@@ -1,0 +1,8 @@
+dataset,n,selection
+Gu 2006 visual source,255,all visual source neurons
+Gu 2006 preference/width panels,255,"width-summary export, pole-duplicated vector-sum preference"
+Gu 2006 FI/geometry,246,complete native sphere plus robust peak filter at every elevation
+Gu 2010 Fig4D workbook,882,one finite preference and exactly one width per row; two width columns pooled
+Gu 2010 visual-only 1D,485,available extracted files; >=6/8 cardinal azimuths and peak MAD <=6; no additional significance filter
+Methods N=254,254,unreconciled historical number; not a current canonical export
+Fig3 moving heading samples,6350,"valid head-frame velocities, speed >0.05 m/s"

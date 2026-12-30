@@ -1,0 +1,30 @@
+[
+  {
+    "check": "MSTd population displayed FI curve",
+    "passed": true
+  },
+  {
+    "check": "MSTd population preferred-heading histogram",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics displayed FI curve",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics preferred-heading histogram",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics displayed FI curve",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics preferred-heading histogram",
+    "passed": true
+  },
+  {
+    "check": "Gu2010 sector counts",
+    "passed": true
+  }
+]

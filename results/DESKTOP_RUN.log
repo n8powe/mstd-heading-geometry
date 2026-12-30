@@ -1,0 +1,36 @@
+RUN prepare_neural_responses
+Neural trial averaging, periodic interpolation and Poisson FI checks passed.
+RUN figure_01_framework
+COMPLETED Figure 01 checks: 1
+RUN figure_02_MSTd_tuning_and_centroid
+COMPLETED Figure 02 checks: 5
+RUN figure_03_macaque_heading_statistics
+COMPLETED Figure 03 checks: 4
+RUN figure_04_flow_MT_MST
+COMPLETED Figure 04 checks: 5
+RUN figure_05_forward_backward_statistics
+COMPLETED Figure 05 checks: 7
+RUN figure_06_fullspace_RDM_similarity
+COMPLETED Figure 06 checks: 6
+RUN figure_07_three_model_tuning
+COMPLETED Figure 07 checks: 21
+RUN figure_08_toy_manifolds
+COMPLETED Figure 08 checks: 11
+RUN supplement_ICA_ReLU
+COMPLETED Figure S_ICA_ReLU checks: 21
+RUN supplement_ICA_signed
+COMPLETED Figure S_ICA_signed checks: 21
+RUN compare_models_to_data
+COMPARING nmf Macaque-statistics
+COMPARING nmf Uniform-statistics
+COMPARING nmf Noise flow
+COMPARING ica_relu Macaque-statistics
+COMPARING ica_relu Uniform-statistics
+COMPARING ica_relu Noise flow
+COMPARING ica_signed Macaque-statistics
+COMPARING ica_signed Uniform-statistics
+COMPARING ica_signed Noise flow
+RUN audit_toy_run_selection
+All three archived14-run toy populations reproduced exactly from candidate runs.
+All main figures and ICA controls regenerated.
+Verified all supplied NMF and ICA bases against regenerated camera/MT inputs.

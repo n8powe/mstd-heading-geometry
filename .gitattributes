@@ -1,0 +1,6 @@
+*.npz binary
+*.npy binary
+*.pickle binary
+*.xlsx binary
+*.pdf binary
+*.png binary

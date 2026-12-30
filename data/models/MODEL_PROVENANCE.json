@@ -1,0 +1,40 @@
+{
+  "MT_shape": [
+    15,
+    15,
+    16,
+    5
+  ],
+  "n_features": 18000,
+  "training_models": "/Users/natep/Documents/All_analyses_MSTd_/MT16_direction_bank_retraining_20261126/models",
+  "test_translation_m_s": 4.0,
+  "test_rotation_rad_s": [
+    0,
+    0,
+    0
+  ],
+  "preferred_direction": "3D activity-weighted vector sum; native26 equal sample weights; one unique response per pole",
+  "preference_grid": "8azimuths at elevations-45,0,+45 plus2unique poles",
+  "dense_grid_PD_not_substituted": true,
+  "all_model_panels": "matched retrained16-direction populations",
+  "training_samples": 6000,
+  "runs": 14,
+  "units_per_run": 64,
+  "macaque_prior": "bottom33%speed azimuthKDEsigma10deg; uniform solid-angle elevation",
+  "training_translation_m_s": "loguniform0.125..8",
+  "FI_tuning_smoothing_sigma_deg": 7.5,
+  "camera": "same calibrated90degree pinhole",
+  "old_paper_folder": "/Users/natep/Documents/All_analyses_MSTd_/paper_figures_logspeed_bottom33_pinhole90_20261126",
+  "source_figure_folder": "/Users/natep/Documents/All_analyses_MSTd_/paper_figures_MT16_native26_4mps_bottom33_pinhole90_20261126",
+  "selection": {
+    "Macaque-statistics": "MacaqueFlow",
+    "Uniform-statistics": "UnnormUniformFlow",
+    "Noise flow": "NoiseFlow"
+  },
+  "excluded_model": "NormUniformFlow",
+  "figure4_model": "UnnormUniformFlow",
+  "retraining": false,
+  "normalization_note": "Only the normalized Uniform variant is removed. Macaque and Noise keep their original per-stimulus L2 MT normalization. Uniform-statistics uses raw MT.",
+  "figure4_MT": "Raw MT from UnnormUniformFlow evaluation, without final population L2",
+  "dataset_or_geometry_changes": false
+}

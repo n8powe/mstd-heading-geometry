@@ -1,0 +1,8 @@
+# Environment used for validation: Python3.9; exact Matplotlib version preserves layouts.
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+pandas==2.3.3
+scikit-learn==1.6.1
+threadpoolctl==3.6.0
+Pillow>=10

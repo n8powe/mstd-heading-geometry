@@ -1,0 +1,13 @@
+{
+  "01a": "figure1_geometry_hierarchy_exaggerated_nonlinear_rotated",
+  "02": "figure2_mstd_tuning_puzzle_two_elevation_centroid_joint_dense_none",
+  "03": "figure3_macaque_heading_histogram_fisher_and_joint_distribution_larger_fonts",
+  "04": "figure4_flow_mt_mst_geometry_overview_0_elevation2",
+  "05": "figure5_forward_backward_FI_and_preference_horizontal_ring_preferences",
+  "06": "figure6_three_models_elevation_bars_top_rdms_shifted_right_uniform_white_lines_no_bottom_key",
+  "07": "figure5_tuning_space_models_with_uniform_l2_cosine_nozscore_rdm_colorbars_preferred_2d_scatter",
+  "08a": "toy_model_architecture_pyvista",
+  "08b": "toy_model_nnmf_1d_and_2d_ellipsoid_compact_manifold_with_geometry_allocation",
+  "S_ICA_ReLU": "figure5_beyeler_ica_relu_scaled3_tuning_space_models",
+  "S_ICA_signed": "figure5_beyeler_ica_signed_scaled3_tuning_space_models"
+}

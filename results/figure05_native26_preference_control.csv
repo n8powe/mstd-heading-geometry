@@ -1,0 +1,3 @@
+population,preference_method,n,forward,backward,binomial_p,projection_signflip_p,projection_mean,projection_ci_low,projection_ci_high
+Macaque-statistics,native26 sphere vector sum,896,101,38,4.4087703911801545e-08,4.999750012499375e-05,0.14009787227212855,0.11067478494355384,0.16886524760204108
+Uniform-statistics,native26 sphere vector sum,896,79,78,0.49999999999999983,0.5735713214339283,-0.0031333797252154046,-0.0347906680144474,0.027919413399149894

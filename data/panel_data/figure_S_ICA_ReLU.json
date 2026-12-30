@@ -1,0 +1,110 @@
+[
+  {
+    "index": 0,
+    "title": "Macaque-statistics",
+    "xlabel": "Preferred azimuth\n(deg)",
+    "ylabel": "Preferred\nelevation (deg)"
+  },
+  {
+    "index": 1,
+    "title": "Uniform-statistics",
+    "xlabel": "Preferred azimuth\n(deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 2,
+    "title": "Noise flow",
+    "xlabel": "Preferred azimuth\n(deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 3,
+    "title": "Tuning widths",
+    "xlabel": "Preferred azimuth\n(deg)",
+    "ylabel": "FWHM width (deg)"
+  },
+  {
+    "index": 4,
+    "title": "Tuning widths",
+    "xlabel": "Preferred azimuth\n(deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 5,
+    "title": "Tuning widths",
+    "xlabel": "Preferred azimuth\n(deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 6,
+    "title": "Fisher information",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Normalized FI"
+  },
+  {
+    "index": 7,
+    "title": "Fisher information",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 8,
+    "title": "Fisher information",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 9,
+    "title": "RDM, 0 deg",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Azimuth (deg)"
+  },
+  {
+    "index": 10,
+    "title": "RDM, 0 deg",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 11,
+    "title": "RDM, 0 deg",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 12,
+    "title": "RDM, +45 deg",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Azimuth (deg)"
+  },
+  {
+    "index": 13,
+    "title": "RDM, +45 deg",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 14,
+    "title": "RDM, +45 deg",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 15,
+    "title": "",
+    "xlabel": "Cosine distance",
+    "ylabel": ""
+  },
+  {
+    "index": 16,
+    "title": "",
+    "xlabel": "Cosine distance",
+    "ylabel": ""
+  },
+  {
+    "index": 17,
+    "title": "",
+    "xlabel": "Cosine distance",
+    "ylabel": ""
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "check": "Macaque-statistics vector-sum preferred directions",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics plotted tuning widths",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics RDM 0",
+    "passed": true
+  },
+  {
+    "check": "Macaque-statistics RDM 45",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics vector-sum preferred directions",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics plotted tuning widths",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics RDM 0",
+    "passed": true
+  },
+  {
+    "check": "Uniform-statistics RDM 45",
+    "passed": true
+  },
+  {
+    "check": "Noise flow vector-sum preferred directions",
+    "passed": true
+  },
+  {
+    "check": "Noise flow plotted tuning widths",
+    "passed": true
+  },
+  {
+    "check": "Noise flow plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Noise flow plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Noise flow plotted FI",
+    "passed": true
+  },
+  {
+    "check": "Noise flow RDM 0",
+    "passed": true
+  },
+  {
+    "check": "Noise flow RDM 45",
+    "passed": true
+  }
+]

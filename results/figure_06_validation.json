@@ -1,0 +1,26 @@
+[
+  {
+    "check": "Full sphere Optic flow",
+    "passed": true
+  },
+  {
+    "check": "Full sphere MSTd population",
+    "passed": true
+  },
+  {
+    "check": "Full sphere Macaque-statistics",
+    "passed": true
+  },
+  {
+    "check": "Full sphere Uniform-statistics",
+    "passed": true
+  },
+  {
+    "check": "Full sphere Noise flow",
+    "passed": true
+  },
+  {
+    "check": "Pairwise Spearman RDM similarity",
+    "passed": true
+  }
+]

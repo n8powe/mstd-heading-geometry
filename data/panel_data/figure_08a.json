@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 1,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 2,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 3,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 4,
+    "title": "",
+    "xlabel": "Latent angle (deg)",
+    "ylabel": "Units"
+  },
+  {
+    "index": 5,
+    "title": "",
+    "xlabel": "Activity / unit max",
+    "ylabel": ""
+  }
+]

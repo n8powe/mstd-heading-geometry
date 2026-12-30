@@ -1,0 +1,49 @@
+{
+  "main_and_support_scripts": 13,
+  "all_scripts_passed": true,
+  "n_figure_checks": 102,
+  "figure_checks_passed": true,
+  "isolation": "Original project file reads explicitly blocked by audit hook during full run",
+  "saved_model_populations_verified": 9,
+  "n_fitted_model_runs": 84,
+  "model_units_per_variant": 896,
+  "max_model_response_relative_error": 2.7703271038824096e-08,
+  "max_preferred_azimuth_error_deg": 0.0002765893318326,
+  "toy_models_independently_refitted": [
+    {
+      "condition": "circle_ordered",
+      "source_run": 1,
+      "n_units": 64,
+      "relative_response_error": 0.0,
+      "passed": true
+    },
+    {
+      "condition": "ellipse_uniform_angle",
+      "source_run": 2,
+      "n_units": 64,
+      "relative_response_error": 0.0,
+      "passed": true
+    },
+    {
+      "condition": "ellipse_high_aspect",
+      "source_run": 1,
+      "n_units": 64,
+      "relative_response_error": 2.8547153522084663e-12,
+      "passed": true
+    },
+    {
+      "condition": "ellipsoid_2d",
+      "source_run": 1,
+      "n_units": 64,
+      "relative_response_error": 1.6690876710443754e-12,
+      "passed": true
+    }
+  ],
+  "full_flow_ensembles_retrained_for_this_export": false,
+  "full_training_code_included": true,
+  "output_figure_components": 11,
+  "original_project_modified": false,
+  "final_destination": "/Users/natep/Desktop/MSTd_submission_code_20261218",
+  "desktop_full_run_passed": true,
+  "desktop_original_project_reads_blocked": true
+}

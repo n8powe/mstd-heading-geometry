@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "title": "MSTd population\nN = 485",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Normalized FI"
+  },
+  {
+    "index": 1,
+    "title": "Macaque-statistics model\nN = 896",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 2,
+    "title": "Uniform-statistics model\nN = 896",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 3,
+    "title": "MSTd population\nN = 882",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": "Neurons / model units"
+  },
+  {
+    "index": 4,
+    "title": "Macaque-statistics model\nN = 896",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": ""
+  },
+  {
+    "index": 5,
+    "title": "Uniform-statistics model\nN = 896",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": ""
+  }
+]

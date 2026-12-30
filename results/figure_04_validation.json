@@ -1,0 +1,22 @@
+[
+  {
+    "check": "analytic flow regenerated",
+    "passed": true
+  },
+  {
+    "check": "MT regenerated from flow",
+    "passed": true
+  },
+  {
+    "check": "Figure4 Optic flow RDM",
+    "passed": true
+  },
+  {
+    "check": "Figure4 MT RDM",
+    "passed": true
+  },
+  {
+    "check": "Figure4 MST RDM",
+    "passed": true
+  }
+]

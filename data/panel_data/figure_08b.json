@@ -1,0 +1,158 @@
+[
+  {
+    "index": 0,
+    "title": "Latent manifold",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 1,
+    "title": "Preferred stimulus",
+    "xlabel": "",
+    "ylabel": "Units"
+  },
+  {
+    "index": 2,
+    "title": "Tuning widths",
+    "xlabel": "",
+    "ylabel": "FWHM (deg)"
+  },
+  {
+    "index": 3,
+    "title": "Fisher information",
+    "xlabel": "",
+    "ylabel": "Norm. FI"
+  },
+  {
+    "index": 4,
+    "title": "RDM",
+    "xlabel": "",
+    "ylabel": "Azimuth"
+  },
+  {
+    "index": 5,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 6,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Units"
+  },
+  {
+    "index": 7,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "FWHM (deg)"
+  },
+  {
+    "index": 8,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Norm. FI"
+  },
+  {
+    "index": 9,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Azimuth"
+  },
+  {
+    "index": 10,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 11,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Units"
+  },
+  {
+    "index": 12,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "FWHM (deg)"
+  },
+  {
+    "index": 13,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Norm. FI"
+  },
+  {
+    "index": 14,
+    "title": "",
+    "xlabel": "",
+    "ylabel": "Azimuth"
+  },
+  {
+    "index": 15,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 16,
+    "title": "",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Elevation (deg)"
+  },
+  {
+    "index": 17,
+    "title": "",
+    "xlabel": "Preferred azimuth (deg)",
+    "ylabel": "FWHM (deg)"
+  },
+  {
+    "index": 18,
+    "title": "",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Norm. FI"
+  },
+  {
+    "index": 19,
+    "title": "",
+    "xlabel": "Azimuth",
+    "ylabel": "Azimuth"
+  },
+  {
+    "index": 20,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 21,
+    "title": "MSTd preferred-direction\ndensity",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Elevation (deg)"
+  },
+  {
+    "index": 22,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 23,
+    "title": "Optic-flow\ncentroid distance",
+    "xlabel": "Azimuth (deg)",
+    "ylabel": "Elevation (deg)"
+  },
+  {
+    "index": 24,
+    "title": "",
+    "xlabel": "",
+    "ylabel": ""
+  },
+  {
+    "index": 25,
+    "title": "Preferred density\nby geometry",
+    "xlabel": "Optic-flow centroid\ndistance",
+    "ylabel": "Preferred-direction density"
+  }
+]
