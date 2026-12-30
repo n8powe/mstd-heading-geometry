@@ -180,19 +180,9 @@
     "sha256": "4ded92c3ece5711046b08e5827db8c3df22a5f01a3498315274c191cbd4e7469"
   },
   {
-    "file": "PROVENANCE.md",
-    "bytes": 10051,
-    "sha256": "079a9b530a1c1ca6513ff47406635c5170958eb44c0f5dea499e35fc2e3ad1af"
-  },
-  {
     "file": "README.md",
-    "bytes": 1049,
-    "sha256": "1e89bdcf5587a875546f00b557b251d88fdfbc15dc61b64d545e4bb19c660299"
-  },
-  {
-    "file": "REPRODUCIBILITY.md",
-    "bytes": 3885,
-    "sha256": "9836aff62240e64f956d72eb140fcc75870050ea85337867f08c54cf7f82e2d7"
+    "bytes": 966,
+    "sha256": "b3863adf5ceda24b4ee118aa59b607a4a2ad384eacef497139815a3f9296f54a"
   },
   {
     "file": "Scripts/_bootstrap.py",
@@ -288,16 +278,6 @@
     "file": "VALIDATION.json",
     "bytes": 1636,
     "sha256": "ac240b0bfc1eb36ac0610d441120ebf868f4d5b98c76c4bd503fcf3f844b2745"
-  },
-  {
-    "file": "VALIDATION.md",
-    "bytes": 1722,
-    "sha256": "121f5f881402c36a7fa06c1d4da67ce44ad7eba44801d678d871f33460229e85"
-  },
-  {
-    "file": "data/DATA_DICTIONARY.md",
-    "bytes": 3207,
-    "sha256": "8fff257a17c3970390d70785b0bbdb977408af92d8fd634b21deabbd57ead0f7"
   },
   {
     "file": "data/FIGURE_MAPPING.json",
