@@ -10,7 +10,7 @@ Run: `python Scripts/run_all.py` → `Figures/` (PDF/SVG/PNG), `results/` (numbe
 - `figure_06_*`: full-space RDMs and similarity.
 - `figure_07_*`: the three models’ tuning properties.
 - `figure_08_*`: toy architecture, manifolds and geometry/allocation.
-- `figure_01_*`: archived conceptual hierarchy schematic.
+- `figure_01_*`: conceptual hierarchy schematic.
 - `supplement_ICA_*`: ICA controls; `compare_models_to_data.py`: bootstrap comparisons.
 - `train_models.py`: MT→MST training; `train_toy_models.py`: toy training (see `REPRODUCIBILITY.md`).
 

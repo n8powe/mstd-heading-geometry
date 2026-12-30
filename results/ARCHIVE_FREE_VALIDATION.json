@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-30",
+  "archived_scripts_present": false,
+  "archive_reads_blocked": true,
+  "original_project_reads_blocked": true,
+  "desktop_source_reads_blocked": true,
+  "commands": [
+    {
+      "command": [
+        "Scripts/run_all.py"
+      ],
+      "returncode": 0,
+      "seconds": 50.731051666
+    },
+    {
+      "command": [
+        "Scripts/train_models.py",
+        "--verify"
+      ],
+      "returncode": 0,
+      "seconds": 2.2588372079999957
+    },
+    {
+      "command": [
+        "Scripts/train_models.py",
+        "--model",
+        "all",
+        "--algorithm",
+        "both",
+        "--runs",
+        "1",
+        "--samples",
+        "128",
+        "--components",
+        "8",
+        "--max-iter",
+        "5",
+        "--output",
+        "results/archive_free_training_smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.6496829579999996
+    },
+    {
+      "command": [
+        "Scripts/train_toy_models.py",
+        "--runs",
+        "1"
+      ],
+      "returncode": 0,
+      "seconds": 5.043293332999994
+    }
+  ],
+  "all_passed": true,
+  "original_project_modified": false,
+  "archived_script_files_removed": 89,
+  "static_archived_only_imports": [],
+  "training_checks": "Saved basis verification, short NMF/ICA execution for all three model conditions, and one64-unit toy training run per condition. Full ensembles were not retrained."
+}

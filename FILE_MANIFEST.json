@@ -1,5 +1,15 @@
 [
   {
+    "file": ".gitattributes",
+    "bytes": 82,
+    "sha256": "a8de42b3d380f2214e742c866806bbc8df19588a562d1830245c9c6b664d6786"
+  },
+  {
+    "file": ".gitignore",
+    "bytes": 52,
+    "sha256": "bc3d362ad7e7c487457dcf125751187cc9b3f7733e0c5e7e6e05c6d08fb72569"
+  },
+  {
     "file": "ENVIRONMENT.json",
     "bytes": 236,
     "sha256": "6ed9037abb3babddc3e44307b30354aa2713a6074f25f0aa017b6c53390964ac"
@@ -176,13 +186,13 @@
   },
   {
     "file": "README.md",
-    "bytes": 1058,
-    "sha256": "f475da118ecee076c1d6efbdd0d8b0d848ab2f86b3c75efd6379420099b7c5d5"
+    "bytes": 1049,
+    "sha256": "1e89bdcf5587a875546f00b557b251d88fdfbc15dc61b64d545e4bb19c660299"
   },
   {
     "file": "REPRODUCIBILITY.md",
-    "bytes": 3868,
-    "sha256": "78dc5ae80fdbf32f3efa9a304223374aaf27b46486f767d16a02c63adec76763"
+    "bytes": 3885,
+    "sha256": "9836aff62240e64f956d72eb140fcc75870050ea85337867f08c54cf7f82e2d7"
   },
   {
     "file": "Scripts/_bootstrap.py",
@@ -276,13 +286,13 @@
   },
   {
     "file": "VALIDATION.json",
-    "bytes": 1479,
-    "sha256": "06cbe7fce0b00f5effb4db2117eabaccb7ae21c66f567cfe6825d8ec250eb6bb"
+    "bytes": 1636,
+    "sha256": "ac240b0bfc1eb36ac0610d441120ebf868f4d5b98c76c4bd503fcf3f844b2745"
   },
   {
     "file": "VALIDATION.md",
-    "bytes": 1344,
-    "sha256": "c6a2beb94c57cb5f2b75ba49aa23d7fdfcdf24cd156643c076c69d39c657e6d7"
+    "bytes": 1722,
+    "sha256": "121f5f881402c36a7fa06c1d4da67ce44ad7eba44801d678d871f33460229e85"
   },
   {
     "file": "data/DATA_DICTIONARY.md",
@@ -296,8 +306,8 @@
   },
   {
     "file": "data/SOURCE_MANIFEST.json",
-    "bytes": 65917,
-    "sha256": "357af1546ecc2ce2f389e8d46cadb72f9159b2e85adabbc14f60f7bb7542c9c5"
+    "bytes": 44566,
+    "sha256": "fadf96e42a584194b31be3c53a0d52b04f504212c1d9ab09afe1ea0045aa54a1"
   },
   {
     "file": "data/behavior/azimuth_prior_pdf.csv",
@@ -1290,6 +1300,11 @@
     "sha256": "44a46db1b72d51994e3cef4170cc193c6880951814c7a5bf513a023d8047087f"
   },
   {
+    "file": "results/ARCHIVE_FREE_VALIDATION.json",
+    "bytes": 1381,
+    "sha256": "eea9483f1889502b62569560b048b255fe183b38d36c751f5177eb2501234b57"
+  },
+  {
     "file": "results/DESKTOP_RUN.log",
     "bytes": 1320,
     "sha256": "26a5d1d5d306ad86493333971ec852bbc4bbd639e3fbb889a0305ac1c0f1bab0"
@@ -1578,450 +1593,5 @@
     "file": "results/validation_training_smoke/UnnormUniformFlow/nmf_run_01.npz",
     "bytes": 545402,
     "sha256": "840decc53dfc47dd4c7a9e07b2dcf0394222f383383531721336d6e715ae879f"
-  },
-  {
-    "file": "source_original/anisotropy_utils.py",
-    "bytes": 65039,
-    "sha256": "2fffe4c7b0c6fb1869f98aad41f03f80245591440710ff9a5d7f290998dc7ca8"
-  },
-  {
-    "file": "source_original/audit_mt_velocity_units_20261125.py",
-    "bytes": 19668,
-    "sha256": "5b20f40c7c186e8764ced164f22c930e3423fa7da600d7574bca498943ebaa8b"
-  },
-  {
-    "file": "source_original/audit_replace_toy_architecture_panel_e_20261215.py",
-    "bytes": 14427,
-    "sha256": "5be42f1670d10ec93941432f1ab186fe55c8addb0c1b759fc532eebbc88feee8"
-  },
-  {
-    "file": "source_original/broaden_MT_training_speeds_20261126.py",
-    "bytes": 14779,
-    "sha256": "257b4f3a0d93d05cc8b02c2283d1f1180ef78e300cc0f87f02f72f83513bd850"
-  },
-  {
-    "file": "source_original/build_focused_logspeed_paper_figures_20261126.py",
-    "bytes": 18648,
-    "sha256": "5279f77f43595e0d4ee06bd1498079b719e7e2b7927166c784bd710f01ff1075"
-  },
-  {
-    "file": "source_original/camera_projection_flow_examples_20261125.py",
-    "bytes": 11338,
-    "sha256": "ae6936e08cc021fa5dcde722407a5504241598215e33c41152344e60494a9f9f"
-  },
-  {
-    "file": "source_original/centroid_directional_model_data_comparisons_20261127.py",
-    "bytes": 8487,
-    "sha256": "08aa81c300cac1049ef004afa53ef4ae0741072b190497597cce163ecca6f665"
-  },
-  {
-    "file": "source_original/circle_warped_conic_methods_compare_pubfig.py",
-    "bytes": 113678,
-    "sha256": "0eab45df1bceb0dafc7d2a46fa98791676b4812d025a7652a3b800839ade9495"
-  },
-  {
-    "file": "source_original/clarify_figure6_rdm_order_20261121.py",
-    "bytes": 4425,
-    "sha256": "46586433c3a398d745c22fa8ec704fc02cdf1200932f88717fe9b89696923615"
-  },
-  {
-    "file": "source_original/combined_geometry_prior_diagnostics_20261126.py",
-    "bytes": 12906,
-    "sha256": "5d61ddaf0e2bb993db43f02a40bc6fc0a8abe0660adf9c6ec7c48c56e2508bc6"
-  },
-  {
-    "file": "source_original/combined_geometry_prior_interactions_20261126.py",
-    "bytes": 15306,
-    "sha256": "4d2b8368f65a87605143789dc456633c89fb65c715d8eaf04c468591ec08e95e"
-  },
-  {
-    "file": "source_original/combined_pd_widths_publication.py",
-    "bytes": 26346,
-    "sha256": "fd45b98d18ef1c7acd4e9ccac3ebda6e57241f13835a51eb943bfe33546439e8"
-  },
-  {
-    "file": "source_original/corrected_camera90_supporting_geometry_20261125.py",
-    "bytes": 5709,
-    "sha256": "1adeffd9212914716fa07145f3154bae896e002e1b5bf1d839eabbc771026e42"
-  },
-  {
-    "file": "source_original/curate_geometry_diagnostics_for_xuexin_20261126.py",
-    "bytes": 20187,
-    "sha256": "1cddaa3c0bcf993226d479d21be4864a0349b20ba92eb6237c169b05d5ed998d"
-  },
-  {
-    "file": "source_original/diagnose_movie_v1_mt_sampling.py",
-    "bytes": 34363,
-    "sha256": "99c7ad9a163d2ae7e8383c50c34e1aa80bf2a8f624370af2aa69de70bdb1f1f3"
-  },
-  {
-    "file": "source_original/directional_heading_density_20261126.py",
-    "bytes": 2359,
-    "sha256": "5b37d62d58ee5b81bb69cb9d9f67544a6679fc6c5b2ee0df7256da1d7aee06bc"
-  },
-  {
-    "file": "source_original/ellipsoid_manifold_methods_compare2d_prefscatter.py",
-    "bytes": 27183,
-    "sha256": "5418944585db9ef2a238b96e9b32015769ec7e9b427c1d945c2fc3477e4af024"
-  },
-  {
-    "file": "source_original/export_MT16_native26_main_figures_20261126.py",
-    "bytes": 14136,
-    "sha256": "57b5ab6a73d1c00b232d42dfc31871adacc9fa2d96882895d36e711e9c6d58e2"
-  },
-  {
-    "file": "source_original/export_combined_diagnostic_model_results_20261126.py",
-    "bytes": 8892,
-    "sha256": "be747d5c510584a6e02769a065710e451790e5d5e1f1b177e8daa272d61c2a3e"
-  },
-  {
-    "file": "source_original/export_large_text_mstd_figures_20261105.py",
-    "bytes": 17168,
-    "sha256": "911e8b7a95ecb9dc790c49dcce5ed9c94248fe05ac1b2402eb0bda8306099707"
-  },
-  {
-    "file": "source_original/export_manuscript_updates_20261121.py",
-    "bytes": 10401,
-    "sha256": "79684ae0c0191e512df8afdeeec7949a3fd4f4d7cc58ec1626a5b66d34eddc60"
-  },
-  {
-    "file": "source_original/export_three_model_figures_large_text_20261201.py",
-    "bytes": 21439,
-    "sha256": "db562004a940148c9e853ca70e27fc23a354d00605fdde22a9d7286960de7ec6"
-  },
-  {
-    "file": "source_original/fi_only_from_csv_strictreal_datasetpanels.py",
-    "bytes": 27887,
-    "sha256": "fe485109177832ccdac46d9175376037d1d2bde92efca67d9c88064d6fddf0a5"
-  },
-  {
-    "file": "source_original/figure5_MT16_quantitative_a_d_e_and_ICA_20261126.py",
-    "bytes": 18488,
-    "sha256": "101b3d6abc29ada93da7e8973caf17846b8a3aa13075178730420682609fc474"
-  },
-  {
-    "file": "source_original/figure5_all_nmf_quantitative_with_centroid_20261127.py",
-    "bytes": 11281,
-    "sha256": "127b7b18ffc27a55ccd8f8c9648aff7e03dd51322d41e87b73300f0f741b5422"
-  },
-  {
-    "file": "source_original/figure5_calibrated_comparisons_actual_centroid_distances_20261127.py",
-    "bytes": 7561,
-    "sha256": "c8e0f6ac791e0f1b83cd5a389f9b9f9d7ed436fc1c2de68157b3edec22e678c9"
-  },
-  {
-    "file": "source_original/figure5_calibrated_figure2_centroid_samples_20261127.py",
-    "bytes": 9508,
-    "sha256": "10e670bf3f19aa41e086cdf8d2335915908e0b7f50129017b0fad5f851aa1827"
-  },
-  {
-    "file": "source_original/figure5_tuning_space_models_basis_normalized.py",
-    "bytes": 8630,
-    "sha256": "b74467d90b1cf9d28afea73b0dbab64a45cec36c40925dc112ed897598f57758"
-  },
-  {
-    "file": "source_original/figure5_tuning_space_models_with_uniform_l2_20260919.py",
-    "bytes": 13486,
-    "sha256": "048bda823f55e0191989a24fe19033452a7b935d1402d0583649a7cb99b2230a"
-  },
-  {
-    "file": "source_original/figure6_fullspace_rdms_with_geometry_allocation_20260919.py",
-    "bytes": 61620,
-    "sha256": "21b4f4dadf0fa3af09e7e46916b294fa3b22f9078aa136b9faff2650eaf69be3"
-  },
-  {
-    "file": "source_original/figure7_fi_forward_backward_1d485.py",
-    "bytes": 7121,
-    "sha256": "10699f7a4bdb21871b4768f6bfab07a58351a724808d37cc444efe511df1a563"
-  },
-  {
-    "file": "source_original/fullgrid_rdm_mds_models_flow_mt_allinone.py",
-    "bytes": 20916,
-    "sha256": "64f0f61c37d8e8b440555f030494c2c742bc75a44b640c77643988a718cbfd65"
-  },
-  {
-    "file": "source_original/fullspace_2d_fisher_flow_mt_model_real_mstd.py",
-    "bytes": 16511,
-    "sha256": "9bda874b7487b3c89c3403da0195c780a4d662d7cf0ec5d5515e91aa56e514a3"
-  },
-  {
-    "file": "source_original/gu2010_mstd_forward_bias_stats.py",
-    "bytes": 13077,
-    "sha256": "d00f8339b94b20c5646951a4005a25aed6b41ac4d599dc5fefac08fd915d2e5b"
-  },
-  {
-    "file": "source_original/gu2010_mstd_widths_publication.py",
-    "bytes": 11049,
-    "sha256": "550ac6d1473ba7d885ee5cc9842005d32a517c95c9191b9983571cb7c4a0ef8a"
-  },
-  {
-    "file": "source_original/image_sequence_v1_mt_coverage.py",
-    "bytes": 3306,
-    "sha256": "36eff3ad38658c53c34d3a4290e8555bd47f10fb807618e3bfe7001718098105"
-  },
-  {
-    "file": "source_original/make_fig1_optic_flow_geometry_pdist_metric_choice.py",
-    "bytes": 18115,
-    "sha256": "f3c9db24be4874948ea2a0721475365ecb7087e47a1aec6efe613affcdbeaf82"
-  },
-  {
-    "file": "source_original/manuscript_model_display_names_20261125.py",
-    "bytes": 3505,
-    "sha256": "5f6d5242809a41776b00d04847f54da6ae1f1933d3f82f851e6cc713e614b5aa"
-  },
-  {
-    "file": "source_original/manuscript_revision_statistics_20261121.py",
-    "bytes": 14776,
-    "sha256": "5b6c17da42a63ce65f482daeb896c3b069971c8d4abe4d14a411aac037ebad44"
-  },
-  {
-    "file": "source_original/mean_population_activity_with_mt_panels.py",
-    "bytes": 7730,
-    "sha256": "9e5bbd5ea0bd53703d7c4daf8433bcf35e68635a8a5136d25dbf62de704a2dd4"
-  },
-  {
-    "file": "source_original/mst_pipeline_beyeler_norm.py",
-    "bytes": 145366,
-    "sha256": "c2528e2e02f40de421ca588494488d8930c5375229377e8094abd3dfcfe5196a"
-  },
-  {
-    "file": "source_original/mstd_model_actual_w_receptive_fields_publication.py",
-    "bytes": 26098,
-    "sha256": "1ac1d2b22b65bb08adf93903715768238e6780c31b8bbb18240871fd5efdaeae"
-  },
-  {
-    "file": "source_original/mt_normalization_schemes_diagnostic_20261126.py",
-    "bytes": 20563,
-    "sha256": "05a0a1431c72cadccbd857919ffdd27d6041970d41dc05b38c7bda5112dbf5af"
-  },
-  {
-    "file": "source_original/mt_normalization_schemes_uncertainty_20261126.py",
-    "bytes": 7440,
-    "sha256": "7633bd32244e33cc6b92b135b3b87caa4552a2f60df5f15127d13189ca201258"
-  },
-  {
-    "file": "source_original/mt_population_vector_length_supplement.py",
-    "bytes": 7975,
-    "sha256": "e23da02508f777e085b55058b2884cb5df9ac32cf27002f954b282b390832749"
-  },
-  {
-    "file": "source_original/mt_population_vector_length_unnormalized_elevations.py",
-    "bytes": 12114,
-    "sha256": "b1e44632980d360dc864b0e0c1263ab113be7d2626b11e11eb6cd54e15f34c6d"
-  },
-  {
-    "file": "source_original/old_mt_publication_training_20261126.py",
-    "bytes": 7791,
-    "sha256": "a47ca66c1004b9e66cb1623e0343b050e0994d2ae6b09d9bf86ee4b4300a2d05"
-  },
-  {
-    "file": "source_original/optic_flow_full_sphere_mds_reference_wireframe.py",
-    "bytes": 6377,
-    "sha256": "f76ee7acda9670214a3dbf155bac38771659b76a90fb406213e0eab3049a2732"
-  },
-  {
-    "file": "source_original/optic_flow_interpolated_full_sphere_euclidean_mds.py",
-    "bytes": 11514,
-    "sha256": "0dc110045f3fe82ea3510ec82829aefb6f5e6f341b8081dc4048a775b6a7636b"
-  },
-  {
-    "file": "source_original/optic_flow_rdm_mds_fisher_elevations_publication.py",
-    "bytes": 14808,
-    "sha256": "76364927618b05d6a844cdf03b09436498ee789a0418a39b7cdc1b04854cad6a"
-  },
-  {
-    "file": "source_original/plot_speed_matched_movie_full_results.py",
-    "bytes": 21933,
-    "sha256": "17869dcf69ddaa8770e3e7f9ea7e7b9b6d4e95147def387c47fbf271b5d73a20"
-  },
-  {
-    "file": "source_original/preferred_heading_grid_resolution_diagnostic_20261126.py",
-    "bytes": 12034,
-    "sha256": "2b8f94d333caef893d4e0434c2e0777817c718aa9eb82c9b6de0af772da9db43"
-  },
-  {
-    "file": "source_original/prepare_publication_bottom33_20261126.py",
-    "bytes": 5739,
-    "sha256": "4456a2cd57ff8b17dab64d3ee8e6bb002dd64978935ce0e2d84c6a382000eea4"
-  },
-  {
-    "file": "source_original/rdm_activity_skewness_followup_figures.py",
-    "bytes": 33269,
-    "sha256": "94e6c9a375e899908706dcd0eafb34e24b2d423ce50aec6ad8e7abdabca73ba1"
-  },
-  {
-    "file": "source_original/real_mstd_1d_geometry_publication.py",
-    "bytes": 11465,
-    "sha256": "500220fd576b235559163bbbdfee1f15a73c09ecffd3925d82b36982a48b91d4"
-  },
-  {
-    "file": "source_original/real_mstd_fi_forward_backward_stats.py",
-    "bytes": 15741,
-    "sha256": "9f2b51d4676475a6b7e0949f91713e2f272e0a6739a82587bc28b0a78d5756eb"
-  },
-  {
-    "file": "source_original/real_mstd_forward_backward_by_elevation.py",
-    "bytes": 27665,
-    "sha256": "b0da1f4034a42334912b2b6a16c29ecb555976f2646f2b0bab32002d88a6f150"
-  },
-  {
-    "file": "source_original/rebuild_camera90_manuscript_outputs_20261125.py",
-    "bytes": 42623,
-    "sha256": "d3cbf8752be52d442f3c1b689a255b5bc9f99e4bad0d26f1269882ff80f7557e"
-  },
-  {
-    "file": "source_original/remake_MT16_three_statistics_models_20261201.py",
-    "bytes": 24548,
-    "sha256": "ba91ad476bd4d17120d2fec508cd0bb95981dfbc55673d298098c2ccb3fca43c"
-  },
-  {
-    "file": "source_original/render_publication_bottom33_20261126.py",
-    "bytes": 19228,
-    "sha256": "fb088e309db020b2ba3d931f46987a5d4abb65f05f1f931746edb1a7236ede94"
-  },
-  {
-    "file": "source_original/restyle_figure4_larger_text_20261124.py",
-    "bytes": 4319,
-    "sha256": "77120d77b21ee7fe12e285355f29bc6f3756dce33759d25f688035d42fe15b5c"
-  },
-  {
-    "file": "source_original/restyle_figure6_similarity_vmin08_20261124.py",
-    "bytes": 4490,
-    "sha256": "d0c8161107307ac4e14d3fa5d4f355906d8be56fd14c5ff1b7f0731a6087ba5d"
-  },
-  {
-    "file": "source_original/retrain_MT16_direction_bank_20261126.py",
-    "bytes": 18306,
-    "sha256": "8913bc026ac8d06da77205e810f30c89a0e55256192be97052ffafb534dd454a"
-  },
-  {
-    "file": "source_original/retrain_manuscript_camera90_20261125.py",
-    "bytes": 12062,
-    "sha256": "4f12319000ed7de3af70444199861298cb76a8266f4248eaca7b57e0984a3db8"
-  },
-  {
-    "file": "source_original/retrain_manuscript_spherical90_20261125.py",
-    "bytes": 11981,
-    "sha256": "cc3425460a4dbeb2266da81020ca52162b7ac08ffbe6a77deb95104da4214662"
-  },
-  {
-    "file": "source_original/reworked_manuscript_figures.py",
-    "bytes": 155945,
-    "sha256": "80e211bfcbc50ff07062b37b1953a38a30775fc879949ae0d3990287df8f2f27"
-  },
-  {
-    "file": "source_original/rotation_axis_manifold_and_model_preferences.py",
-    "bytes": 14756,
-    "sha256": "f165fd36361714cfe5133dfe044632bda903528a627532a5eb65a3b5af30ccbd"
-  },
-  {
-    "file": "source_original/run_image_sequence_v1_mt.py",
-    "bytes": 30618,
-    "sha256": "348d70d1ad849429b1bcd9e39d06e28ce63d44d3ca036381dbddae943d566376"
-  },
-  {
-    "file": "source_original/run_speed_matched_movie_v1_mt.py",
-    "bytes": 15309,
-    "sha256": "dd743ba4342fa9d987657e3cdcd702903b48f3ab66674d0980e2f7d9f2a3785e"
-  },
-  {
-    "file": "source_original/si_elevation_geometry_model_data_comparison.py",
-    "bytes": 14595,
-    "sha256": "ae548613c4be142a55c1a0f118f61db5207af6ef06146e4386751847e0c49da4"
-  },
-  {
-    "file": "source_original/simoncelli_heeger_movie_frontend.py",
-    "bytes": 14359,
-    "sha256": "afe20a1afa7e2e6b693bff1d3aa97c006605745fcf1b4a44290faa90f89eac1d"
-  },
-  {
-    "file": "source_original/simoncelli_mt_nmf_publication.py",
-    "bytes": 20403,
-    "sha256": "b460e16c948a21269322e751331cc61d1aea8f5738e17529ec33537d2ec5a1e4"
-  },
-  {
-    "file": "source_original/simple_model_additional_diagnostics_20260917.py",
-    "bytes": 85177,
-    "sha256": "b560288437bd7aa9d88ec181433808a2e8813a8ea0f25a1c99dc50fc358b6e6f"
-  },
-  {
-    "file": "source_original/speed_matched_movie_frontend.py",
-    "bytes": 5043,
-    "sha256": "1c7421e4703cde6d0b38617fb833d8876d12d81864cc9a962967de361c4d154e"
-  },
-  {
-    "file": "source_original/spherical_fov_flow_geometry.py",
-    "bytes": 14641,
-    "sha256": "e1c88e8f473821ec56a12d6bb3796a0dcd7308de4e19df52a5d195b9d30c70e9"
-  },
-  {
-    "file": "source_original/stimulus_space_2d_flow_mt_model_real_mstd.py",
-    "bytes": 20729,
-    "sha256": "b789de3da6eb621c689c58ef3878e80bc02fedbd8c775420272e335a852406fc"
-  },
-  {
-    "file": "source_original/time_centered_movie_v1_mt_full_figure.py",
-    "bytes": 18536,
-    "sha256": "5a0fe58c417439e68751f2c8aea08228f54841a21930e46a5c7d12889aefaba3"
-  },
-  {
-    "file": "source_original/toy_model_architecture_pyvista.py",
-    "bytes": 15761,
-    "sha256": "c1c17a64e308a9af976bcd5d70d8c0e355ea121aeb79e604edbaf4a9dc404ed0"
-  },
-  {
-    "file": "source_original/toy_model_compact_manifold_geometry_allocation.py",
-    "bytes": 11575,
-    "sha256": "6504e3bd78644efe0117811f9a292c970d554859483f4c2854ae00fed4da1cce"
-  },
-  {
-    "file": "source_original/toy_simple_requested_variants.py",
-    "bytes": 24478,
-    "sha256": "c0bcd411e1c052b00ceb90cb07b503153d9422e8d847e8a8c831b0e5414a3c4c"
-  },
-  {
-    "file": "source_original/train_MT_log_speed_coverage_control_20261126.py",
-    "bytes": 6562,
-    "sha256": "a5350423b77042e42c590c1d9dd1d5955950a1d34f42dbba0f78798ca460fa49"
-  },
-  {
-    "file": "source_original/train_calibrated_camera90_models_20261125.py",
-    "bytes": 12487,
-    "sha256": "33689187e2c6f989f8b91a9608b1ef1acffc9d61e04697f4bc4e05dab83a78ff"
-  },
-  {
-    "file": "source_original/train_uniform_l2_spherical_nmf_20261125.py",
-    "bytes": 23818,
-    "sha256": "3208300c291985f6ed1f7bfd0f44afc28bcf16db69d8fb73be35d01d6b5de0e7"
-  },
-  {
-    "file": "source_original/translation_speed_tuning_sensitivity_20261126.py",
-    "bytes": 14937,
-    "sha256": "e481b77f492d778c73c86d36aa3d6d2b30291e0b77fe506d137ed860f3a9cd12"
-  },
-  {
-    "file": "source_original/update_MT16_directional_density_and_MT_interpretation_20261126.py",
-    "bytes": 15339,
-    "sha256": "932905dc4e1528a3e6fca93ca4b44bd1c79fb676d17ee10e5d3576c963da742e"
-  },
-  {
-    "file": "source_original/update_centroid_density_all26_figures_20261125.py",
-    "bytes": 13597,
-    "sha256": "34744d946f5af49f5e39a97825f7d4831ddc87d7537fe962e5501ca4141de28e"
-  },
-  {
-    "file": "source_original/update_model_data_comparison_485_FI_20261123.py",
-    "bytes": 7465,
-    "sha256": "0d5234fe235a4d5ff456b2dd85133d065f286be28447f1cd90cf9b54f5a5e01f"
-  },
-  {
-    "file": "source_original/update_toy_bottom_row_calibrated_models_20261125.py",
-    "bytes": 15294,
-    "sha256": "ada79db1f8fb8a7d21cf752c5baab3bfc4c63caa658ba9ec11f2b314643cf25c"
-  },
-  {
-    "file": "source_original/widths_only_from_csv_preferredel_or_fixedel_with_inputG.py",
-    "bytes": 35885,
-    "sha256": "f4ce46ede52f661d2b4af36411d2aecf8133138f17a1f746807be7c62539219b"
   }
 ]

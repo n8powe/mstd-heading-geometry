@@ -45,5 +45,8 @@
   "original_project_modified": false,
   "final_destination": "/Users/natep/Desktop/MSTd_submission_code_20261218",
   "desktop_full_run_passed": true,
-  "desktop_original_project_reads_blocked": true
+  "desktop_original_project_reads_blocked": true,
+  "archived_script_files_removed": 89,
+  "archive_free_validation_passed": true,
+  "archive_free_validation_report": "results/ARCHIVE_FREE_VALIDATION.json"
 }
