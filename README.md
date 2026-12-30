@@ -1,4 +1,4 @@
-# MSTd manuscript code
+# Representational Geometry of MSTd
 
 Install: `python -m pip install -r requirements.txt`
 Run: `python Scripts/run_all.py` → `Figures/` (PDF/SVG/PNG), `results/` (numbers/checks).
