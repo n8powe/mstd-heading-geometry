@@ -180,9 +180,14 @@
     "sha256": "4ded92c3ece5711046b08e5827db8c3df22a5f01a3498315274c191cbd4e7469"
   },
   {
+    "file": "LICENSE",
+    "bytes": 1093,
+    "sha256": "c037c6d49485f186fd968cb62a0736581165faad7c61c9a199874de5d3d7674b"
+  },
+  {
     "file": "README.md",
-    "bytes": 966,
-    "sha256": "b3863adf5ceda24b4ee118aa59b607a4a2ad384eacef497139815a3f9296f54a"
+    "bytes": 1128,
+    "sha256": "3b4552108233e3e34861bf5f203078f703a6307d19afca52ab9649360a89bc11"
   },
   {
     "file": "Scripts/_bootstrap.py",
